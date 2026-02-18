@@ -4,6 +4,7 @@
 ## How to use
 
 ```bash
+workon kitchenaid-passgen
 python3 passgen.py
 ```
 
